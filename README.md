@@ -25,3 +25,5 @@ This is a starter frontend scaffold for **Voultify** (a Google Drive-like app) w
 ## Notes
 - The UI is fully frontend-only. Hooks that will later call your backend are marked as TODO in code.
 - Replace `src/assets/logo.jpg` with your preferred transparent PNG/SVG to improve rendering.
+
+# Voultify is gives you the solution to manage your files
